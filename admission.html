@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>داخلہ - جامعہ فاروق اعظم</title>
+  <style>
+    body {
+      font-family: 'Noto Nastaliq Urdu', serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #006400;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    nav {
+      background: #004d00;
+      text-align: center;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      width: 80%;
+      margin: auto;
+      padding: 20px;
+    }
+    .admission {
+      background: rgb(240, 134, 217);
+      margin: 15px 0;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    }
+    .admission h2 {
+      color: #006400;
+      margin-bottom: 10px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    label {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-family: inherit;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px;
+      background: #006400;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #004d00;
+    }
+    footer {
+      background: #006400;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>جامعہ فاروق اعظم</h1>
+  <p>قرآن و سنت کی روشنی میں تعلیم و تربیت</p>
+</header>
+
+<nav>
+  <a href="index.html">صفحہ اول</a>
+  <a href="about.html">ہمارا تعارف</a>
+  <a href="courses.html">کورسز</a>
+  <a href="admission.html">داخلہ</a>
+  <a href="contact.html">رابطہ</a>
+</nav>
+
+<section>
+  <div class="admission">
+    <h2>داخلہ کے اصول و ضوابط</h2>
+    <ul>
+      <li>طلبہ کا اخلاق و کردار اسلامی تعلیمات کے مطابق ہونا ضروری ہے۔</li>
+      <li>عمر کے لحاظ سے مناسب کلاس میں داخلہ دیا جائے گا۔</li>
+      <li>داخلہ انٹرویو اور ٹیسٹ کے بعد ہی کنفرم ہوگا۔</li>
+    </ul>
+  </div>
+
+  <div class="admission">
+    <h2>کورسز میں داخلہ</h2>
+    <ul>
+      <li>حفظ القرآن الکریم</li>
+      <li>تجوید و قرأت</li>
+      <li>درسِ نظامی (عالم کورس)</li>
+      <li>ناظرہ قرآن</li>
+      <li>مختصر دینی و اخلاقی کورسز</li>
+    </ul>
+  </div>
+
+  <div class="admission">
+    <h2>ضروری کاغذات</h2>
+    <ul>
+      <li>داخلہ فارم مکمل پُر شدہ</li>
+      <li>دو پاسپورٹ سائز تصاویر</li>
+      <li>شناختی کارڈ / ب فارم کی فوٹوکاپی</li>
+      <li>سابقہ تعلیمی اسناد (اگر ہوں)</li>
+    </ul>
+  </div>
+
+  <div class="admission">
+    <h2>داخلہ کا طریقہ کار</h2>
+    <p>درخواست فارم جامعہ کے دفتر سے حاصل کریں یا ویب سائٹ سے ڈاؤنلوڈ کریں۔  
+       فارم مکمل کرنے کے بعد مطلوبہ کاغذات کے ساتھ جمع کرائیں۔  
+       انٹرویو اور ٹیسٹ کی تاریخ بذریعہ فون یا نوٹس بورڈ پر بتا دی جائے گی۔</p>
+  </div>
+
+  <div class="admission">
+    <h2>آن لائن داخلہ فارم</h2>
+    <form action="#" method="post">
+      <label>نام:</label>
+      <input type="text" name="name" required>
+
+      <label>والد کا نام:</label>
+      <input type="text" name="father_name" required>
+
+      <label>تاریخ پیدائش:</label>
+      <input type="date" name="dob" required>
+
+      <label>کورس منتخب کریں:</label>
+      <select name="course" required>
+        <option value="">--- کورس منتخب کریں ---</option>
+        <option value="hifz">حفظ القرآن الکریم</option>
+        <option value="tajweed">تجوید و قرأت</option>
+        <option value="dars">درس نظامی</option>
+        <option value="nazira">ناظرہ قرآن</option>
+        <option value="short">مختصر اسلامی کورس</option>
+      </select>
+
+      <label>فون نمبر:</label>
+      <input type="text" name="phone" required>
+
+      <label>ای میل (اختیاری):</label>
+      <input type="email" name="email">
+
+      <label>پتہ:</label>
+      <textarea name="address" rows="3" required></textarea>
+
+      <button type="submit">فارم جمع کروائیں</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 جامعہ فاروق اعظم - جملہ حقوق محفوظ ہیں</p>
+</footer>
+
+</body>
+</html>
